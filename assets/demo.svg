@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="15">
+  <rect width="1000" height="430" rx="14" fill="#0B1220"/>
+  <circle cx="30" cy="24" r="7" fill="#F04438"/><circle cx="52" cy="24" r="7" fill="#F5A524"/><circle cx="74" cy="24" r="7" fill="#22C55E"/>
+  <text x="400" y="29" fill="#64748B" font-size="13">example session (illustration)</text>
+  <text x="30" y="70" fill="#94A3B8">&gt;</text><text x="50" y="70" fill="#F8FAFC">Weekly usage is at 84% and resets in 2 days. Tomorrow is our release.</text>
+  <text x="30" y="110" fill="#A855F7">● Using token-economy</text>
+  <text x="30" y="140" fill="#E2E8F0">Reserve: stop line at 93%; only the release session works above it.</text>
+  <text x="30" y="166" fill="#E2E8F0">/context: 88k tokens of tools and skills per turn. 41 plugins unused here:</text>
+  <text x="50" y="190" fill="#F5A524">→ disable them in Settings › Plugins (list below)</text>
+  <text x="30" y="220" fill="#E2E8F0">Sessions at a clean step end:</text>
+  <text x="50" y="244" fill="#22C55E">✓ api     resume note written → run /compact</text>
+  <text x="50" y="268" fill="#22C55E">✓ docs    resume note written → run /compact</text>
+  <text x="50" y="292" fill="#F5A524">… ui      mid-task: compact at its next step end</text>
+  <text x="30" y="322" fill="#E2E8F0">Hourly status check-ins → every 6 h; the status pane shows the rest.</text>
+  <text x="30" y="346" fill="#E2E8F0">Effort: relays on medium, the release plan on high.</text>
+  <text x="30" y="386" fill="#22C55E">Weekly usage stays under the stop line, and the release session keeps its reserve.</text>
+</svg>

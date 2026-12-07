@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0F172A"/><stop offset="1" stop-color="#1E293B"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="18" fill="url(#g)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="70" y="125" font-size="64" font-weight="700" fill="#F8FAFC">token-economy</text>
+    <text x="72" y="175" font-size="26" fill="#94A3B8">Make your Claude Code usage limits last the week.</text>
+    <text x="72" y="215" font-size="20" fill="#64748B">A skill for long, multi-session work, with no loss of quality.</text>
+  </g>
+  <g transform="translate(830,70)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#CBD5E1">
+    <text y="0">Weekly</text>
+    <rect y="12" width="300" height="22" rx="6" fill="#334155"/><rect y="12" width="285" height="22" rx="6" fill="#F04438"/>
+    <text x="0" y="58" fill="#64748B">before</text>
+    <rect y="78" width="300" height="22" rx="6" fill="#334155"/><rect y="78" width="150" height="22" rx="6" fill="#22C55E"/>
+    <text x="0" y="124" fill="#64748B">after (illustration)</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="470" rx="14" fill="#0F172A"/>
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#F8FAFC">The eight levers, largest first</text>
+  <g font-size="17" fill="#E2E8F0">
+    <g transform="translate(40,80)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#F04438"/><text x="24" y="26">1  Trim unused plugins and connectors: every turn of every session gets lighter</text></g>
+    <g transform="translate(40,128)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#F04438"/><text x="24" y="26">2  Short contexts: resume note at each step end, then /compact or a fresh session</text></g>
+    <g transform="translate(40,176)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#F5A524"/><text x="24" y="26">3  Effort matched to the task: medium for relays, max only for real design</text></g>
+    <g transform="translate(40,224)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#F5A524"/><text x="24" y="26">4  Wake sessions less: batch messages, report at step ends only</text></g>
+    <g transform="translate(40,272)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#F5A524"/><text x="24" y="26">5  A local status pane instead of asking the model "where are we?"</text></g>
+    <g transform="translate(40,320)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#22C55E"/><text x="24" y="26">6  Reviews sized by risk: full fresh-context review where stakes are real</text></g>
+    <g transform="translate(40,368)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#22C55E"/><text x="24" y="26">7  A weekly reserve and a stop line before the days that matter</text></g>
+    <g transform="translate(40,416)"><rect width="920" height="40" rx="8" fill="#1E293B"/><rect width="8" height="40" rx="4" fill="#22C55E"/><text x="24" y="26">8  Check a model's real cost before switching to it</text></g>
+  </g>
+</svg>

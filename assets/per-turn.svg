@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="360" rx="14" fill="#0F172A"/>
+  <text x="40" y="50" font-size="24" font-weight="700" fill="#F8FAFC">What every turn re-reads, before your first word</text>
+  <text x="40" y="78" font-size="15" fill="#94A3B8">Measured on one real Claude Code session with ~70 plugins enabled (tokens per turn)</text>
+  <g font-size="15">
+    <rect x="40" y="110" width="310" height="44" fill="#F04438"/><text x="50" y="138" fill="#fff">MCP tools 31k</text>
+    <rect x="350" y="110" width="250" height="44" fill="#F5A524"/><text x="360" y="138" fill="#111">System tools 25k</text>
+    <rect x="600" y="110" width="150" height="44" fill="#A855F7"/><text x="610" y="138" fill="#fff">Skills 15k</text>
+    <rect x="750" y="110" width="104" height="44" fill="#60A5FA"/><text x="758" y="138" fill="#111">System 10k</text>
+    <rect x="854" y="110" width="91" height="44" fill="#64748B"/><text x="860" y="138" fill="#fff">Instr. 9k</text>
+  </g>
+  <text x="40" y="190" font-size="16" fill="#CBD5E1">≈ 90k tokens of overhead, paid again on every turn of every session.</text>
+  <text x="40" y="240" font-size="20" font-weight="700" fill="#F8FAFC">Then the conversation itself grows each turn</text>
+  <g font-size="14" fill="#CBD5E1">
+    <rect x="40" y="260" width="60" height="26" fill="#22C55E"/><text x="110" y="279">turn 10</text>
+    <rect x="40" y="292" width="260" height="26" fill="#F5A524"/><text x="310" y="311">turn 500</text>
+    <rect x="40" y="324" width="560" height="26" fill="#F04438"/><text x="610" y="343">turn 2,000: resume note + /compact here</text>
+  </g>
+</svg>
